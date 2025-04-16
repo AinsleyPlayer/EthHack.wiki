@@ -1,4 +1,4 @@
-Ainsley & Sebastian
+Done with Ainsley and Sebastian
 
 ## portscanner
 
@@ -15,5 +15,24 @@ Code for scan ( There were other elements of my other portscanner that allowed f
 
 ## DNS Reverse Lookup
 
+We are going to attempt a zone transfer. This won't work because it is a secured DNS server.
 
+![image](https://github.com/user-attachments/assets/05417f7c-ae16-4491-8b8c-d31811e2f03e)
+
+
+Now, let's try a reverse lookup.  Take a look at the following nslookup command.  We can force nslookup to use a specific dns server (2) to lookup a host (1)
+
+![image](https://github.com/user-attachments/assets/ab77f5f4-07c3-422d-b7a9-4d076c98960e)
+
+### Deliverable 3
+
+A script that takes a network prefix and a specific dns server in which to perform a lookup.
+
+![image](https://github.com/user-attachments/assets/8652d5ea-119c-493c-87ab-a20a777e80a2)
+
+### Deliverable 4
+
+Code for deliverable above.
+
+![image](https://github.com/user-attachments/assets/d4e40ead-9ba4-429d-91c5-cc0112130c1a)
 
