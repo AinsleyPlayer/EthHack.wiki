@@ -1,4 +1,4 @@
-Done with Ainsley and Sebastian
+Done with Ainsley and Sebastian (Some deliverables were completed on my machine, some completed on his)
 
 ## portscanner
 
@@ -12,6 +12,8 @@ Code for scan ( There were other elements of my other portscanner that allowed f
 ### Deliverable 2
 ![{DB07FEBB-2904-489A-9764-1F0FC70B2258}](https://github.com/user-attachments/assets/1be65ca3-6b0f-4335-99ef-26c519727df8)
 
+
+***
 
 ## DNS Reverse Lookup
 
@@ -35,4 +37,62 @@ A script that takes a network prefix and a specific dns server in which to perfo
 Code for deliverable above.
 
 ![image](https://github.com/user-attachments/assets/d4e40ead-9ba4-429d-91c5-cc0112130c1a)
+
+
+***
+## Using NMAP
+
+
+### Deliverable 5
+Use Nmap to dinf our DNS server, we will need an output that
+
+skips host discovery
+uses a grepable output to send results to dns-servers2.txt
+only scans for a single tcp port across 10.0.5.0/24
+only reports "open" ports
+
+
+![{E0C8CDA0-6967-442C-8726-708FE9903210}](https://github.com/user-attachments/assets/ef8c0a23-c8e7-4b5d-9ebc-1ec6b1183675)
+
+![{B89E1F6F-6D13-4994-B82B-D6AA3D0EBD5C}](https://github.com/user-attachments/assets/501b28db-e434-4212-9029-e29b39fd3d6e)
+
+
+
+***
+
+
+## Reverse Lookup with NMAP
+
+### Deliverable 6
+
+The following nmap command will use -sL (list targets) while specifying a dns server.
+
+
+![{C2591DD1-A75E-4620-96FC-D59416737DCA}](https://github.com/user-attachments/assets/5cbb6733-f959-45e3-a6fc-20363a033fe3)
+
+
+***
+
+
+## Zone Transfer
+
+Refer to the following site:  [https://digi.ninja/projects/zonetransferme.phpLinks to an external site.](https://digi.ninja/projects/zonetransferme.php).  The documentation is simply outstanding.
+
+This security researcher has kindly set up a weak dns server that allows zone transfer.  We will use the following commands to see what a successful zone transfer looks like.
+
+Find the name servers:
+
+![{B10C72F6-FC03-43DE-8B49-883AE14228D5}](https://github.com/user-attachments/assets/f4b91cd0-850f-4572-9ee7-36a7fb3f2886)
+
+
+💡Note, in some of the later versions of Kali, you need to hunt down the name servers within very verbose output. 
+
+ 
+ Attempt the zone transfer:
+
+
+![{1FA31FA6-B1B9-402A-A533-E598D680AA28}](https://github.com/user-attachments/assets/f96f3d31-3f09-4d73-80f3-0fee294ae0cc)
+
+
+![{D48187F9-2E58-4E37-9259-F727F73354A6}](https://github.com/user-attachments/assets/5a47d9ad-e6c8-4280-9a43-b25eff064ae1)
 
