@@ -101,6 +101,9 @@ Find the name servers:
 
 ***
 
+![{4C9A7DA9-2DD4-4E66-84F3-8D685BE294AE}](https://github.com/user-attachments/assets/ee312429-b2ea-4a6b-9f82-c09d3c55e7a7)
+
 
 ## Reflection
 
+This lab provided valuable experience in DNS enumeration, and zone transferring. We were able to successfully create/develop a few bash scripts to scan a /24 subnet for open DNS ports, conducting reverse lookups, and complete a zone transfer. We (Ainsley and Sebastian) have deepened our understanding of how DNS can be leveraged to reveal internal infrastructure details. The process of organizing code, pushing updates to GitHub, and structuring repositories also reinforced good development and collaboration practices. Although the secured DNS server blocked zone transfers as expected, exploring a purposely vulnerable DNS server at [zonetransfer.me](http://zonetransfer.me/) illustrated the potential risks of misconfigurations. Overall, this lab emphasized the importance of DNS in penetration testing and the power of scripting and tools like nmap to automate and streamline enumeration tasks.
