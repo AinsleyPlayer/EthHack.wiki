@@ -90,9 +90,17 @@ Find the name servers:
  
  Attempt the zone transfer:
 
-
 ![{1FA31FA6-B1B9-402A-A533-E598D680AA28}](https://github.com/user-attachments/assets/f96f3d31-3f09-4d73-80f3-0fee294ae0cc)
+
+### Deliverable 7
+ zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address.
 
 
 ![{D48187F9-2E58-4E37-9259-F727F73354A6}](https://github.com/user-attachments/assets/5a47d9ad-e6c8-4280-9a43-b25eff064ae1)
+
+
+***
+
+
+## Reflection
 
