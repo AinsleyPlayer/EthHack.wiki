@@ -10,6 +10,7 @@ Remember, that trick of using a specific DNS server (the one on shire), to looku
 
 ### Deliverable 1. Provide a screenshot that shows the lookup and reported hostname.
 
+![image](https://github.com/user-attachments/assets/3f2d1d89-a044-4cd9-b2e1-04219e5ee438)
 
 ***
 
@@ -52,6 +53,10 @@ Ideally, you should have a list under 1,500 entries
 The linux "wc" command (aka word count) can show you how many lines are in a file
 Record the command you used
 
+
+![image](https://github.com/user-attachments/assets/a58e40b4-3f36-4685-9551-c44d7e62c0bb)
+
+
 Note:  the list to be mangled needs to have a newline at the bottom of it.  When you look at it in nano, make sure there is a line after the last word.
 
 
@@ -62,11 +67,23 @@ Target Server: 10.0.5.21
 ### Deliverable 2. 
 Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions. Provide a screenshot of both your command and results.
 
+![image](https://github.com/user-attachments/assets/ec0b7f92-3569-41db-be33-53b608649179)
+
+![image](https://github.com/user-attachments/assets/7d8b8839-c460-4e31-9e1c-838d24eeb7ea)
+
+
 ### Deliverable 3. 
 Let's see if we can get a little more information on your website such as hidden directories. Research the dirb command and run it against the webserver.  Turn off recursion.   Provide a screenshot of anything secret you've found.
 
+![image](https://github.com/user-attachments/assets/944a16ba-f0dd-4f30-b902-e39a3dfe9bb7)
+
+
 ### Deliverable 4. 
 Provide a screenshot that displays a prompt when attempting to access a protected directory.
+
+
+![image](https://github.com/user-attachments/assets/95675b53-7ed9-4ed9-bc7d-23080ff8a733)
+
 
 💡 Kali has multiple tools to script password guessing logins. Medusa, ncrack and hydra are all options. Take a few minutes to assess all three tools and pick one.  Feel free to try another tool, though hydra should work for this lab (tested and verified).
 
@@ -85,6 +102,12 @@ Start with one of the group member's output lists from rsmangler to try and gues
 ### Deliverable 5. 
 For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. (Make sure you validate all of these work)
 
+![image](https://github.com/user-attachments/assets/94afc3e8-eecb-436e-bb6f-f545004f4104)
+
+![image](https://github.com/user-attachments/assets/c09e1803-4b53-4241-8960-9375f7625528)
+
+![image](https://github.com/user-attachments/assets/7996b58a-adad-4989-b84a-60019dbb9941)
+
 
 # Brute Forcing System Accounts
 
@@ -96,14 +119,4 @@ The target server also has SSH login accounts for the same staff members though 
 ### Deliverable 6. 
 Submit screenshots of your tool of choice reporting successful ssh password guesses of at least 3 member's linux accounts.
 
-
-
-### Deliverable 8. Reflection. 
-
-This is a good time to reflect on your own passwords. Answer the following and provide a link (if your wiki is public, just answer in the submission rather than posting your weaknesses to the internet).  
-
-Are your own passwords guessable?
-Are they repeated over multiple systems and services?
-Are they included in lists such as rockyou?  
-How can you improve your password tradecraft?
-What are you doing right?
+![image](https://github.com/user-attachments/assets/9b188a74-74e0-4bbc-bb01-c4967f20b7f3)
